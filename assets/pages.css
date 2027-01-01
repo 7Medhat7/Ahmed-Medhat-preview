@@ -1,0 +1,17 @@
+/* Service pages. Same tokens and surfaces as the rest of the site; nothing
+   here restyles an existing component. */
+.page-title { font-size: var(--text-2xl); letter-spacing: -.028em; margin: 0 0 var(--space-3); }
+html[lang="ar"] .page-title { letter-spacing: 0; line-height: 1.45; }
+.page-cta { display: flex; flex-wrap: wrap; gap: .7rem; margin-top: var(--space-4); }
+.service-card h2 { font-size: var(--text-md); letter-spacing: -.02em; margin: 0 0 .5rem; }
+.service-card h3 { margin: 0 0 .5rem; }
+.service-link { display: block; text-decoration: none; color: inherit; }
+.service-link:hover, .service-link:focus-visible { border-color: var(--ink); }
+.service-more { display: inline-block; margin-top: .9rem; font-size: .86rem; color: var(--muted); }
+.deliverables { gap: .45rem; }
+.deliverables li { font-size: .88rem; padding: .35rem .7rem; }
+.steps { display: grid; gap: 1.3rem; margin: 0; padding: 0; list-style: none; }
+.step-item { display: grid; grid-template-columns: auto 1fr; gap: 1rem; align-items: start; }
+.step-item p { margin: 0; }
+.step-item .service-num { margin: 0; }
+@media (max-width: 640px) { .step-item { grid-template-columns: 1fr; gap: .3rem; } }
